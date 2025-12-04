@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Silvethon Ventures</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+  }
+  .container {
+    max-width: 600px;
+    padding: 20px;
+  }
+  .logo {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 32px;
+    font-weight: bold;
+  }
+  .horse-icon {
+    width: 120px;
+    height: 80px;
+    background: silver;
+    mask: url('#horse-silhouette');
+    -webkit-mask: url('#horse-silhouette');
+    margin-bottom: 10px;
+  }
+  .definition {
+    text-align: left;
+    margin: 0 auto;
+    font-size: 18px;
+    line-height: 1.6;
+  }
+  .buttons {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  button {
+    background: #fff;
+    color: #000;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0">
+  <defs>
+    <!-- Placeholder simple horse silhouette shape-->
+    <clipPath id="horse-silhouette" clipPathUnits="objectBoundingBox">
+      <path d="M0.1,0.7 L0.2,0.5 L0.3,0.4 L0.35,0.25 L0.5,0.2 L0.6,0.3 L0.75,0.4 L0.9,0.6 L0.8,0.7 L0.6,0.65 L0.45,0.75 L0.3,0.8 Z" />
+    </clipPath>
+  </defs>
+</svg>
+
+<div class="container">
+  <div class="logo">
+    <img src="logo.jpg" alt="Silvethon Ventures Logo" style="width:160px;display:block;margin-bottom:10px;"/>
+    <div>Silvethon Ventures</div>
+  </div>
+
+  <div class="definition">
+    <strong>silvethon</strong> <i>noun</i><br />
+    /sil-veh-thon/ 🔊<br />
+    <div>
+      Silver horse (enterprising and aspiring) that runs a marathon (long term perspective)
+    </div>
+  </div>
+
+  <div class="buttons">
+    <button onclick="window.location.href='mailto:hello@silvethon.com'">Write to us !</button>
+    <button onclick="window.location.href='tel:+917709553117'">Lets have a quick word ?</button>
+  </div>
+</div>
+</body>
+</html>
